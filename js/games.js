@@ -19,16 +19,16 @@ fetch('../assets/games.json')
     if (!container) return;
 
     games.forEach(game => {
-      const image = document.createElement('img');
-      image.src = game.image;
-      image.alt = game.name;
-      image.className = 'gamesy';
-      image.dataset.name = game.name;
-      image.setAttribute('data-tilt', '');
-      image.addEventListener('click', () => {
-        window.location.href = game.link;
-      });
-      container.appendChild(image);
+      const a = document.createElement('a');
+      a.href = game.link;
+      const i = document.createElement('img');
+      i.src = game.i;
+      i.alt = game.name;
+      i.className = 'gamesy';
+      i.dataset.name = game.name;
+      i.setAttribute('data-tilt', '');
+      a.appendChild(i);
+      container.appendChild(a);
     });
 
     if (window.VanillaTilt) {
