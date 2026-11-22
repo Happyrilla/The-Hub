@@ -22,7 +22,7 @@ fetch('../assets/games.json')
       const a = document.createElement('a');
       a.href = game.link;
       const i = document.createElement('img');
-      i.src = game.i;
+      i.src = game.image;
       i.alt = game.name;
       i.className = 'gamesy';
       i.dataset.name = game.name;
