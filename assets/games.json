@@ -290,6 +290,11 @@
     "name": "Bad Time Simulator"
   },
   {
+    "image": "../games and ruffle/gamer/gamer.png",
+    "link": "../games and ruffle/gamer/gamer.html",
+    "name": "Gamer's mod"
+  },
+  {
     "image": "../games and ruffle/undertale/undertale logo.png",
     "link": "../games and ruffle/undertale/undertale.html",
     "name": "Undertale"
