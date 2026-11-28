@@ -16,15 +16,15 @@
     <a href="/g" style="position: absolute; top: 5%; left: 1%; text-decoration: none; border: none; font-size: 40px; display: flex; align-items: center; gap: 8px;">
         <i class="fa-solid fa-left-long"></i> back
     </a>
-    <iframe src="https://yandex.com/games/app/gamers-mod-448583?utm_source=distrib&skip-guard=1&header=no&utm_medium=granny-games.com&flags=%7B%22adv_sticky_banner_disabled%22%3Atrue%7D" frameborder="0" style="position: absolute; width: 1130px; height: 580px; left: 55%; top: 50%; transform: translate(-50%, -50%);"></iframe>
+    <iframe src="./game.html" frameborder="0" style="position: absolute; width: 1130px; height: 580px; left: 55%; top: 50%; transform: translate(-50%, -50%);"></iframe>
     <button onclick="changee()">Dosent work? Press me</button>
-    
+
     <script>
         const iframe = document.querySelector('iframe');
 
         function changee() {
             const websimUrl = 'https://gamersmod--juleean.on.websim.com/';
-            const yandexUrl = 'https://yandex.com/games/app/gamers-mod-448583?utm_source=distrib&skip-guard=1&header=no&utm_medium=granny-games.com&flags=%7B%22adv_sticky_banner_disabled%22%3Atrue%7D';
+            const yandexUrl = './game.html';
 
             if (iframe.src.includes('websim.com')) {
                 iframe.src = yandexUrl;
