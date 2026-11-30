@@ -1,8 +1,10 @@
 function getRandomInt(min, max) {
   return Math.floor(Math.random() * (max - min + 1)) + min;
 }
+const num1 = getRandomInt(1, 4)
 
-if (getRandomInt(1, 4) === 1) {
+if (num1 === 1) {
+    const num2 = getRandomInt(1, 2)
     const container = document.createElement("span")
     const ad = document.createElement("img")
     const close = document.createElement("img")
@@ -10,9 +12,9 @@ if (getRandomInt(1, 4) === 1) {
     close.classList.add("close-btn")
     close.innerText = "\u00D7"
     if (window.location.hostname.endsWith('.github.io')) {
-        ad.src = `/The-Hub/assets/ads/${getRandomInt(1, 2)}.png`
+        ad.src = `/The-Hub/assets/ads/${num2}.png`
     } else {
-        ad.src = `/assets/ads/${getRandomInt(1, 2)}.png`
+        ad.src = `/assets/ads/${num2}.png`
     }
     container.appendChild(ad)
     container.appendChild(close)
