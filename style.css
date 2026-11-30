@@ -374,6 +374,17 @@ linksy:hover {
     padding: 0.7rem;
 }
 
+.ad {
+    width: 50rem;
+    height: 10rem;
+    border-radius: 15px;
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
 body a {
     outline: none;
     text-decoration: none;

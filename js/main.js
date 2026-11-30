@@ -5,7 +5,8 @@ const js = [
   "shortcut.js",
   "panic.js",
   "replace.js",
-  "hair.js"
+  "hair.js",
+  "ad.js"
 ]
 
 const mainScript = document.currentScript;
