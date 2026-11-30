@@ -20,4 +20,5 @@ if (num1 === 1) {
     }
     container.appendChild(ad)
     container.appendChild(close)
+    document.body.appendChild(container)
 }
