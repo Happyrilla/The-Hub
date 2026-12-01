@@ -375,38 +375,69 @@ linksy:hover {
 }
 
 .ad {
-    width: 20rem;
-    height: 7rem;
-    border-radius: 15px;
     position: fixed;
     bottom: 16px;
     left: 50%;
     transform: translateX(-50%);
-    z-index: 10;
-    display: inline-block;
+    z-index: 900;
+    display: block;
+    width: min(30rem, calc(100vw - 2rem));
+    aspect-ratio: 3 / 1;
     line-height: 0;
-    box-shadow: 0 0 30px 2px rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    background-color: #222;
+    box-shadow: 0 6px 24px 2px rgba(0, 0, 0, 0.45);
+    animation: ad-in 0.3s ease-out;
 }
 
-ad img {
-  display: block;
+.ad .ad-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
 }
 
-ad .close-btn {
-  position: absolute;
-  top: -8px;
-  right: -8px;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;    
-  background: #222;
-  color: #fff;
-  text-decoration: none;
-  font-size: 14px;
-  line-height: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.ad .close-btn {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    background: #222;
+    color: #fff;
+    font: 600 16px/1 "Roboto", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.ad .close-btn:hover {
+    background-color: #c66767;
+    transform: scale(1.1);
+}
+
+@keyframes ad-in {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 10px);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+@media (max-width: 640px) {
+    .ad {
+        bottom: 4.5rem;
+    }
 }
 
 body a {
