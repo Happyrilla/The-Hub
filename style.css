@@ -328,6 +328,8 @@ linksy:hover {
     bottom: 0;
     right: 0;
     margin: 10px;
+    display: flex;
+    gap: 8px;
 }
 
 .reqbtn {
@@ -344,8 +346,8 @@ linksy:hover {
     cursor: pointer;
 }
 
-.reqbtn :hover {
-    transform: scale(1.2);
+.reqbtn:hover {
+    transform: scale(1.05);
 }
 
 .iframec {
