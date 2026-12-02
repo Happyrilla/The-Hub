@@ -24,7 +24,8 @@ if (getRandomInt(1, 10) === 1) {
         ad.src = adSource;
       } else {
         const basePath = window.location.hostname.endsWith(".github.io") ? "/The-Hub" : "";
-        ad.src = `${basePath}/assets/ads/${adSource}`;
+        const fileName = /\.[a-z0-9]+$/i.test(adSource) ? adSource : `${adSource}.png`;
+        ad.src = `${basePath}/assets/ads/${fileName}`;
       }
 
       const close = document.createElement("button");
