@@ -295,6 +295,16 @@
     "name": "Gamer's mod"
   },
   {
+    "image": "../games and ruffle/half-life/half-life.png",
+    "link": "../games and ruffle/half-life/half-life.html",
+    "name": "Half Life"
+  },
+  {
+    "image": "../games and ruffle/ragdoll/ragdoll.png",
+    "link": "../games and ruffle/ragdoll/ragdoll.html",
+    "name": "Stickman Ragdoll"
+  },
+  {
     "image": "../games and ruffle/undertale/undertale logo.png",
     "link": "../games and ruffle/undertale/undertale.html",
     "name": "Undertale"
