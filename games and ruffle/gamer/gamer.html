@@ -17,22 +17,5 @@
         <i class="fa-solid fa-left-long"></i> back
     </a>
     <iframe src="./game.html" frameborder="0" style="position: absolute; width: 1130px; height: 580px; left: 55%; top: 50%; transform: translate(-50%, -50%);"></iframe>
-    <button onclick="changee()">Dosent work? Press me</button>
-
-    <script>
-        const iframe = document.querySelector('iframe');
-
-        function changee() {
-            const websimUrl = 'https://gamersmod--juleean.on.websim.com/';
-            const yandexUrl = './game.html';
-
-            if (iframe.src.includes('websim.com')) {
-                iframe.src = yandexUrl;
-            } else {
-                iframe.src = websimUrl;
-            }
-        }
-
-    </script>
 </body>
 </html>
