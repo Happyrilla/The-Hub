@@ -305,6 +305,21 @@
     "name": "Stickman Ragdoll"
   },
   {
+    "image": "../games and ruffle/blum-ball/blum-ball.png",
+    "link": "../games and ruffle/blum-ball/blum-ball.html",
+    "name": "Blumgi Ball"
+  },
+  {
+    "image": "../games and ruffle/blum-race/blum-race.png",
+    "link": "../games and ruffle/blum-race/blum-race.html",
+    "name": "Blumgi Racers"
+  },
+  {
+    "image": "../games and ruffle/stack/stack.png",
+    "link": "../games and ruffle/stack/stack.html",
+    "name": "Stack"
+  },
+  {
     "image": "../games and ruffle/undertale/undertale logo.png",
     "link": "../games and ruffle/undertale/undertale.html",
     "name": "Undertale"
