@@ -320,6 +320,11 @@
     "name": "Stack"
   },
   {
+    "image": "../games and ruffle/dash/dash.png",
+    "link": "../games and ruffle/dash/dash.html",
+    "name": "Geometry Dash"
+  },
+  {
     "image": "../games and ruffle/undertale/undertale logo.png",
     "link": "../games and ruffle/undertale/undertale.html",
     "name": "Undertale"
