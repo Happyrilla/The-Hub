@@ -427,7 +427,7 @@ class VanillaTilt {
       perspective: 1000,
       easing: "cubic-bezier(.03,.98,.52,.99)",
       scale: 1.1,
-      speed: 100,
+      speed: 900,
       transition: true,
       axis: null,
       glare: false,
