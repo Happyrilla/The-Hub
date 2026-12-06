@@ -325,6 +325,21 @@
     "name": "Geometry Dash"
   },
   {
+    "image": "../games and ruffle/fnaf1/fnaf1.png",
+    "link": "../games and ruffle/fnaf1/fnaf1.html",
+    "name": "Five Nights at Freddy's 1 fnaf"
+  },
+  {
+    "image": "../games and ruffle/fnaf2/fnaf2.png",
+    "link": "../games and ruffle/fnaf2/fnaf2.html",
+    "name": "Five Nights at Freddy's 2 fnaf"
+  },
+  {
+    "image": "../games and ruffle/fnaf3/fnaf3.png",
+    "link": "../games and ruffle/fnaf3/fnaf3.html",
+    "name": "Five Nights at Freddy's 3 fnaf"
+  },
+  {
     "image": "../games and ruffle/undertale/undertale logo.png",
     "link": "../games and ruffle/undertale/undertale.html",
     "name": "Undertale"
