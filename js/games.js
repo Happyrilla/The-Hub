@@ -20,9 +20,9 @@ fetch('../assets/games.json')
 
     games.forEach(game => {
       const a = document.createElement('a');
-      a.href = game.link;
+      a.href = "../games and ruffle/" + game.link;
       const i = document.createElement('img');
-      i.src = game.image;
+      i.src = "../games and ruffle/" + game.image;
       i.alt = game.name;
       i.className = 'gamesy';
       i.dataset.name = game.name;

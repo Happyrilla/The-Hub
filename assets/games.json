@@ -1,352 +1,352 @@
 [
   {
-    "image": "../games and ruffle/btd1/btd1 logo.png",
-    "link": "../games and ruffle/btd1/btd1.html",
+    "image": "btd1/btd1 logo.png",
+    "link": "btd1/btd1.html",
     "name": "Bloons Tower Defense 1"
   },
   {
-    "image": "../games and ruffle/btd3/btd3 logo.png",
-    "link": "../games and ruffle/btd3/btd3.html",
+    "image": "btd3/btd3 logo.png",
+    "link": "btd3/btd3.html",
     "name": "Bloons Tower Defense 3"
   },
   {
-    "image": "../games and ruffle/btd5/btd5 logo.png",
-    "link": "../games and ruffle/btd5/btd5.html",
+    "image": "btd5/btd5 logo.png",
+    "link": "btd5/btd5.html",
     "name": "Bloons Tower Defense 5"
   },
   {
-    "image": "../games and ruffle/prison/prison logo.png",
-    "link": "../games and ruffle/prison/prison.html",
+    "image": "prison/prison logo.png",
+    "link": "prison/prison.html",
     "name": "Escaping The Prison"
   },
   {
-    "image": "../games and ruffle/complex/complex logo.png",
-    "link": "../games and ruffle/complex/complex.html",
+    "image": "complex/complex logo.png",
+    "link": "complex/complex.html",
     "name": "Fleeing The Complex"
   },
   {
-    "image": "../games and ruffle/airship/airship logo.png",
-    "link": "../games and ruffle/airship/airship.html",
+    "image": "airship/airship logo.png",
+    "link": "airship/airship.html",
     "name": "Airship"
   },
   {
-    "image": "../games and ruffle/diamond/diamond logo.png",
-    "link": "../games and ruffle/diamond/diamond.html",
+    "image": "diamond/diamond logo.png",
+    "link": "diamond/diamond.html",
     "name": "Stealing The Diamond"
   },
   {
-    "image": "../games and ruffle/fpa/Fpa logo.png",
-    "link": "../games and ruffle/fpa/fpa.html",
+    "image": "fpa/Fpa logo.png",
+    "link": "fpa/fpa.html",
     "name": "Fancy Pants Adventures 2"
   },
   {
-    "image": "../games and ruffle/fancypants/fancypants logo.png",
-    "link": "../games and ruffle/fancypants/fancypants.html",
+    "image": "fancypants/fancypants logo.png",
+    "link": "fancypants/fancypants.html",
     "name": "Fancy Pants Adventures"
   },
   {
-    "image": "../games and ruffle/hobo/hobo logo.png",
-    "link": "../games and ruffle/hobo/hobo.html",
+    "image": "hobo/hobo logo.png",
+    "link": "hobo/hobo.html",
     "name": "Hobo"
   },
   {
-    "image": "../games and ruffle/hobo2/hobo2 logo.png",
-    "link": "../games and ruffle/hobo2/hobo2.html",
+    "image": "hobo2/hobo2 logo.png",
+    "link": "hobo2/hobo2.html",
     "name": "Hobo 2"
   },
   {
-    "image": "../games and ruffle/hobo3/hobo3 logo.png",
-    "link": "../games and ruffle/hobo3/hobo3.html",
+    "image": "hobo3/hobo3 logo.png",
+    "link": "hobo3/hobo3.html",
     "name": "Hobo 3"
   },
   {
-    "image": "../games and ruffle/hobo4/hobo4 logo.png",
-    "link": "../games and ruffle/hobo4/hobo4.html",
+    "image": "hobo4/hobo4 logo.png",
+    "link": "hobo4/hobo4.html",
     "name": "Hobo 4"
   },
   {
-    "image": "../games and ruffle/hobo5/hobo5 logo.png",
-    "link": "../games and ruffle/hobo5/hobo5.html",
+    "image": "hobo5/hobo5 logo.png",
+    "link": "hobo5/hobo5.html",
     "name": "Hobo 5"
   },
   {
-    "image": "../games and ruffle/hobo6/hobo6.png",
-    "link": "../games and ruffle/hobo6/hobo6.html",
+    "image": "hobo6/hobo6.png",
+    "link": "hobo6/hobo6.html",
     "name": "Hobo 6"
   },
   {
-    "image": "../games and ruffle/hobo7/hobo7.png",
-    "link": "../games and ruffle/hobo7/hobo7.html",
+    "image": "hobo7/hobo7.png",
+    "link": "hobo7/hobo7.html",
     "name": "Hobo 7"
   },
   {
-    "image": "../games and ruffle/mario/mario.png",
-    "link": "../games and ruffle/mario/mario.html",
+    "image": "mario/mario.png",
+    "link": "mario/mario.html",
     "name": "Super Mario Bros"
   },
   {
-    "image": "../games and ruffle/supermario63/supermario63 background.png",
-    "link": "../games and ruffle/supermario63/supermario63.html",
+    "image": "supermario63/supermario63 background.png",
+    "link": "supermario63/supermario63.html",
     "name": "Super Mario 63"
   },
   {
-    "image": "../games and ruffle/mar64/mar64.png",
-    "link": "../games and ruffle/mar64/mar64.html",
+    "image": "mar64/mar64.png",
+    "link": "mar64/mar64.html",
     "name": "Super Mario 64"
   },
   {
-    "image": "../games and ruffle/portal/portal logo.png",
-    "link": "../games and ruffle/portal/portal.html",
+    "image": "portal/portal logo.png",
+    "link": "portal/portal.html",
     "name": "Portal"
   },
   {
-    "image": "../games and ruffle/quiz/quiz logo.png",
-    "link": "../games and ruffle/quiz/quiz.html",
+    "image": "quiz/quiz logo.png",
+    "link": "quiz/quiz.html",
     "name": "Quiz"
   },
   {
-    "image": "../games and ruffle/strike/strike.png",
-    "link": "../games and ruffle/strike/strike.html",
+    "image": "strike/strike.png",
+    "link": "strike/strike.html",
     "name": "Flash Strike"
   },
   {
-    "image": "../games and ruffle/fly/fly.png",
-    "link": "../games and ruffle/fly/fly.html",
+    "image": "fly/fly.png",
+    "link": "fly/fly.html",
     "name": "Learn To Fly"
   },
   {
-    "image": "../games and ruffle/cookie/cookie logo.png",
-    "link": "../games and ruffle/cookie/cookie.html",
+    "image": "cookie/cookie logo.png",
+    "link": "cookie/cookie.html",
     "name": "Cookie"
   },
   {
-    "image": "../games and ruffle/moto/moto logo.png",
-    "link": "../games and ruffle/moto/moto.html",
+    "image": "moto/moto logo.png",
+    "link": "moto/moto.html",
     "name": "Moto 3XM"
   },
   {
-    "image": "../games and ruffle/eagle/eagle logo.png",
-    "link": "../games and ruffle/eagle/eagle.html",
+    "image": "eagle/eagle logo.png",
+    "link": "eagle/eagle.html",
     "name": "Eaglercraft"
   },
   {
-    "image": "../games and ruffle/ovo/ovo logo.png",
-    "link": "../games and ruffle/ovo/ovo.html",
+    "image": "ovo/ovo logo.png",
+    "link": "ovo/ovo.html",
     "name": "OVO"
   },
   {
-    "image": "../games and ruffle/drivemad/drivemad logo.png",
-    "link": "../games and ruffle/drivemad/drivemad.html",
+    "image": "drivemad/drivemad logo.png",
+    "link": "drivemad/drivemad.html",
     "name": "Drive Mad"
   },
   {
-    "image": "../games and ruffle/bitlife/bitlife logo.png",
-    "link": "../games and ruffle/bitlife/bitlife.html",
+    "image": "bitlife/bitlife logo.png",
+    "link": "bitlife/bitlife.html",
     "name": "Bitlife"
   },
   {
-    "image": "../games and ruffle/obby/obby.png",
-    "link": "../games and ruffle/obby/obby.html",
+    "image": "obby/obby.png",
+    "link": "obby/obby.html",
     "name": "3X3 Obby"
   },
   {
-    "image": "../games and ruffle/shooter/shooter.png",
-    "link": "../games and ruffle/shooter/shooter.html",
+    "image": "shooter/shooter.png",
+    "link": "shooter/shooter.html",
     "name": "Kawaii Shooter"
   },
   {
-    "image": "../games and ruffle/drift/drift logo.png",
-    "link": "../games and ruffle/drift/drift.html",
+    "image": "drift/drift logo.png",
+    "link": "drift/drift.html",
     "name": "Drift"
   },
   {
-    "image": "../games and ruffle/dogsim/dogsim logo.png",
-    "link": "../games and ruffle/dogsim/dogsim.html",
+    "image": "dogsim/dogsim logo.png",
+    "link": "dogsim/dogsim.html",
     "name": "Dog Life Simulator"
   },
   {
-    "image": "../games and ruffle/pokred/pokred.png",
-    "link": "../games and ruffle/pokred/pokred.html",
+    "image": "pokred/pokred.png",
+    "link": "pokred/pokred.html",
     "name": "Pokemon Red"
   },
   {
-    "image": "../games and ruffle/ruby/ruby.png",
-    "link": "../games and ruffle/ruby/ruby.html",
+    "image": "ruby/ruby.png",
+    "link": "ruby/ruby.html",
     "name": "Pokemon Ruby"
   },
   {
-    "image": "../games and ruffle/platinum/platinum.png",
-    "link": "../games and ruffle/platinum/platinum.html",
+    "image": "platinum/platinum.png",
+    "link": "platinum/platinum.html",
     "name": "Pokemon Platinum"
   },
   {
-    "image": "../games and ruffle/tetris/tetris.png",
-    "link": "../games and ruffle/tetris/tetris.html",
+    "image": "tetris/tetris.png",
+    "link": "tetris/tetris.html",
     "name": "Tetris"
   },
   {
-    "image": "../games and ruffle/country/country.png",
-    "link": "../games and ruffle/country/country.html",
+    "image": "country/country.png",
+    "link": "country/country.html",
     "name": "Donkey Kong Country"
   },
   {
-    "image": "../games and ruffle/kirby/kirby.png",
-    "link": "../games and ruffle/kirby/kirby.html",
+    "image": "kirby/kirby.png",
+    "link": "kirby/kirby.html",
     "name": "Kirby Super Star"
   },
   {
-    "image": "../games and ruffle/million/million.png",
-    "link": "../games and ruffle/million/million.html",
+    "image": "million/million.png",
+    "link": "million/million.html",
     "name": "Who Wants to Be a Millionaire"
   },
   {
-    "image": "../games and ruffle/jive/jive.png",
-    "link": "../games and ruffle/jive/jive.html",
+    "image": "jive/jive.png",
+    "link": "jive/jive.html",
     "name": "Jive Machine"
   },
   {
-    "image": "../games and ruffle/tomb/tomb.png",
-    "link": "../games and ruffle/tomb/tomb.html",
+    "image": "tomb/tomb.png",
+    "link": "tomb/tomb.html",
     "name": "Tomb Of The Mask"
   },
   {
-    "image": "../games and ruffle/solar/solar.png",
-    "link": "../games and ruffle/solar/solar.html",
+    "image": "solar/solar.png",
+    "link": "solar/solar.html",
     "name": "Solar Smash"
   },
   {
-    "image": "../games and ruffle/bottle/bottle.png",
-    "link": "../games and ruffle/bottle/bottle.html",
+    "image": "bottle/bottle.png",
+    "link": "bottle/bottle.html",
     "name": "Bottle Jump 3D"
   },
   {
-    "image": "../games and ruffle/slope/slope.png",
-    "link": "../games and ruffle/slope/slope.html",
+    "image": "slope/slope.png",
+    "link": "slope/slope.html",
     "name": "Slope"
   },
   {
-    "image": "../games and ruffle/baldi/baldi.png",
-    "link": "../games and ruffle/baldi/baldi.html",
+    "image": "baldi/baldi.png",
+    "link": "baldi/baldi.html",
     "name": "Baldi's Basics"
   },
   {
-    "image": "../games and ruffle/getting/getting.png",
-    "link": "../games and ruffle/getting/getting.html",
+    "image": "getting/getting.png",
+    "link": "getting/getting.html",
     "name": "Getting Over It"
   },
   {
-    "image": "../games and ruffle/neighbor/neighbor.png",
-    "link": "../games and ruffle/neighbor/neighbor.html",
+    "image": "neighbor/neighbor.png",
+    "link": "neighbor/neighbor.html",
     "name": "That's Not My Neighbor"
   },
   {
-    "image": "../games and ruffle/people/people.png",
-    "link": "../games and ruffle/people/people.html",
+    "image": "people/people.png",
+    "link": "people/people.html",
     "name": "People Playground"
   },
   {
-    "image": "../games and ruffle/money/money.png",
-    "link": "../games and ruffle/money/money.html",
+    "image": "money/money.png",
+    "link": "money/money.html",
     "name": "Bloodmoney"
   },
   {
-    "image": "../games and ruffle/wordle/wordle.png",
-    "link": "../games and ruffle/wordle/wordle.html",
+    "image": "wordle/wordle.png",
+    "link": "wordle/wordle.html",
     "name": "Wordle"
   },
   {
-    "image": "../games and ruffle/happy/happy.png",
-    "link": "../games and ruffle/happy/happy.html",
+    "image": "happy/happy.png",
+    "link": "happy/happy.html",
     "name": "Happy Glass"
   },
   {
-    "image": "../games and ruffle/hook/hook.png",
-    "link": "../games and ruffle/hook/hook.html",
+    "image": "hook/hook.png",
+    "link": "hook/hook.html",
     "name": "Stickman Hook"
   },
   {
-    "image": "../games and ruffle/fnf/fnf.png",
-    "link": "../games and ruffle/fnf/fnf.html",
+    "image": "fnf/fnf.png",
+    "link": "fnf/fnf.html",
     "name": "Friday Night Funkin FNF"
   },
   {
-    "image": "../games and ruffle/tunnel/tunnel.png",
-    "link": "../games and ruffle/tunnel/tunnel.html",
+    "image": "tunnel/tunnel.png",
+    "link": "tunnel/tunnel.html",
     "name": "Tunnel Rush"
   },
   {
-    "image": "../games and ruffle/snow/snow.png",
-    "link": "../games and ruffle/snow/snow.html",
+    "image": "snow/snow.png",
+    "link": "snow/snow.html",
     "name": "Snow Rider 3D"
   },
   {
-    "image": "../games and ruffle/subway/subway.png",
-    "link": "../games and ruffle/subway/subway.html",
+    "image": "subway/subway.png",
+    "link": "subway/subway.html",
     "name": "Subway Surfers"
   },
   {
-    "image": "../games and ruffle/bad/bad.png",
-    "link": "../games and ruffle/bad/bad.html",
+    "image": "bad/bad.png",
+    "link": "bad/bad.html",
     "name": "Bad Time Simulator"
   },
   {
-    "image": "../games and ruffle/gamer/gamer.png",
-    "link": "../games and ruffle/gamer/gamer.html",
+    "image": "gamer/gamer.png",
+    "link": "gamer/gamer.html",
     "name": "Gamer's mod"
   },
   {
-    "image": "../games and ruffle/half-life/half-life.png",
-    "link": "../games and ruffle/half-life/half-life.html",
+    "image": "half-life/half-life.png",
+    "link": "half-life/half-life.html",
     "name": "Half Life"
   },
   {
-    "image": "../games and ruffle/ragdoll/ragdoll.png",
-    "link": "../games and ruffle/ragdoll/ragdoll.html",
+    "image": "ragdoll/ragdoll.png",
+    "link": "ragdoll/ragdoll.html",
     "name": "Stickman Ragdoll"
   },
   {
-    "image": "../games and ruffle/blum-ball/blum-ball.png",
-    "link": "../games and ruffle/blum-ball/blum-ball.html",
+    "image": "blum-ball/blum-ball.png",
+    "link": "blum-ball/blum-ball.html",
     "name": "Blumgi Ball"
   },
   {
-    "image": "../games and ruffle/blum-race/blum-race.png",
-    "link": "../games and ruffle/blum-race/blum-race.html",
+    "image": "blum-race/blum-race.png",
+    "link": "blum-race/blum-race.html",
     "name": "Blumgi Racers"
   },
   {
-    "image": "../games and ruffle/stack/stack.png",
-    "link": "../games and ruffle/stack/stack.html",
+    "image": "stack/stack.png",
+    "link": "stack/stack.html",
     "name": "Stack"
   },
   {
-    "image": "../games and ruffle/dash/dash.png",
-    "link": "../games and ruffle/dash/dash.html",
+    "image": "dash/dash.png",
+    "link": "dash/dash.html",
     "name": "Geometry Dash"
   },
   {
-    "image": "../games and ruffle/fnaf1/fnaf1.png",
-    "link": "../games and ruffle/fnaf1/fnaf1.html",
+    "image": "fnaf1/fnaf1.png",
+    "link": "fnaf1/fnaf1.html",
     "name": "Five Nights at Freddy's 1 fnaf"
   },
   {
-    "image": "../games and ruffle/fnaf2/fnaf2.png",
-    "link": "../games and ruffle/fnaf2/fnaf2.html",
+    "image": "fnaf2/fnaf2.png",
+    "link": "fnaf2/fnaf2.html",
     "name": "Five Nights at Freddy's 2 fnaf"
   },
   {
-    "image": "../games and ruffle/fnaf3/fnaf3.png",
-    "link": "../games and ruffle/fnaf3/fnaf3.html",
+    "image": "fnaf3/fnaf3.png",
+    "link": "fnaf3/fnaf3.html",
     "name": "Five Nights at Freddy's 3 fnaf"
   },
   {
-    "image": "../games and ruffle/undertale/undertale logo.png",
-    "link": "../games and ruffle/undertale/undertale.html",
+    "image": "undertale/undertale logo.png",
+    "link": "undertale/undertale.html",
     "name": "Undertale"
   },
   {
-    "image": "../games and ruffle/deltarune/deltarune logo.png",
-    "link": "../games and ruffle/deltarune/deltarune.html",
+    "image": "deltarune/deltarune logo.png",
+    "link": "deltarune/deltarune.html",
     "name": "Deltarune"
   }
 ]
