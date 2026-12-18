@@ -16,6 +16,17 @@
     <a href="/g" style="position: absolute; top: 5%; left: 1%; text-decoration: none; border: none; font-size: 40px; display: flex; align-items: center; gap: 8px;">
         <i class="fa-solid fa-left-long"></i> back
     </a>
-    <iframe src="https://happyrilla.github.io/storage/geometry-dash" frameborder="0" style="position: absolute; width: 1130px; height: 580px; left: 55%; top: 50%; transform: translate(-50%, -50%);" allowfullscreen allow="fullscreen"></iframe>
+    <iframe src="https://happyrilla.github.io/web-dashers" frameborder="0" style="position: absolute; width: 1030px; height: 580px; left: 55%; top: 50%; transform: translate(-50%, -50%);" allowfullscreen allow="fullscreen"></iframe>
+    <button style="display: block; margin-right: 86%; margin-top: 30%;font-size: 15px;" onclick="change()">have a bad browser? <br> Click me!</button>
+    <script>
+        const iframe = document.querySelector('iframe');
+        function change() {
+            if (iframe.src === "https://happyrilla.github.io/web-dashers") {
+                iframe.src = "https://happyrilla.github.io/storage/geometry-dash";
+            } else {
+                iframe.src = "https://happyrilla.github.io/web-dashers";
+            }
+        }
+    </script>
 </body>
 </html>
