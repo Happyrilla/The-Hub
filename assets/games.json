@@ -250,6 +250,21 @@
     "name": "Bloodmoney"
   },
   {
+    "image": "hep/hep.png",
+    "link": "hep/hep.html",
+    "name": "Human Expenditure Program"
+  },
+  {
+    "image": "repo/repo.png",
+    "link": "repo/repo.html",
+    "name": "R.E.P.O repo"
+  },
+  {
+    "image": "ultrakill/ultrakill.png",
+    "link": "ultrakill/ultrakill.html",
+    "name": "Ultrakill"
+  },
+  {
     "image": "wordle/wordle.png",
     "link": "wordle/wordle.html",
     "name": "Wordle"
@@ -343,6 +358,11 @@
     "image": "undertale/undertale logo.png",
     "link": "undertale/undertale.html",
     "name": "Undertale"
+  },
+  {
+    "image": "undyellow/undyellow.png",
+    "link": "undyellow/undyellow.html",
+    "name": "Undertale Yellow"
   },
   {
     "image": "deltarune/deltarune logo.png",
