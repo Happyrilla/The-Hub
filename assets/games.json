@@ -265,6 +265,11 @@
     "name": "Ultrakill"
   },
   {
+    "image": "bendy/bendy.png",
+    "link": "bendy/bendy.html",
+    "name": "Bendy And The Ink Machine"
+  },
+  {
     "image": "wordle/wordle.png",
     "link": "wordle/wordle.html",
     "name": "Wordle"
