@@ -270,6 +270,11 @@
     "name": "Bendy And The Ink Machine"
   },
   {
+    "image": "cuphead/cuphead.png",
+    "link": "cuphead/cuphead.html",
+    "name": "Cuphead"
+  },
+  {
     "image": "wordle/wordle.png",
     "link": "wordle/wordle.html",
     "name": "Wordle"
